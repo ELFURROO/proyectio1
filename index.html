@@ -1,0 +1,70 @@
+<!doctype html> 
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aggretsuko — Bienvenido</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Landing -->
+  <main class="landing">
+    <div class="bg-slide"></div>
+
+    <div class="landing-content">
+      <h1 class="site-title">Aggretsuko</h1>
+      <p class="site-sub">creado por: José de Jesús Hernandez Cámara</p>
+
+      <div class="cta">
+        <button id="open-register" class="btn btn-primary">Crear cuenta</button>
+        <button id="open-login" class="btn btn-ghost">Iniciar sesión</button>
+      </div>
+      <p class="small-note"></p>
+    </div>
+  </main>
+
+  <!-- Modal Register -->
+  <div class="modal" id="modal-register" aria-hidden="true">
+    <div class="modal-card">
+      <h2>Crear cuenta</h2>
+      <form id="form-register">
+        <label>Nombre de usuario
+          <input type="text" id="reg-username" required>
+        </label>
+        <label>Correo
+          <input type="email" id="reg-email" required>
+        </label>
+        <label>Contraseña
+          <input type="password" id="reg-password" minlength="6" required>
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Crear cuenta</button>
+          <button type="button" class="btn btn-ghost" id="close-register">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal Login -->
+  <div class="modal" id="modal-login" aria-hidden="true">
+    <div class="modal-card">
+      <h2>Iniciar sesión</h2>
+      <form id="form-login">
+        <label>Usuario o correo
+          <input type="text" id="login-user" required>
+        </label>
+        <label>Contraseña
+          <input type="password" id="login-pass" required>
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary">Entrar</button>
+          <button type="button" class="btn btn-ghost" id="close-login">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/bg-move.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

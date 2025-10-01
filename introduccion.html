@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aggretsuko — Introducción</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo">A</div>
+    <div class="nav-search"><input placeholder="Buscar"></div>
+    <nav class="nav-list">
+      <a class="nav-item" href="main.html">Inicio</a>
+      <a class="nav-item" href="personajes.html">Personajes</a>
+      <a class="nav-item active" href="#">Introducción</a>
+      <a class="nav-item" href="imagenes.html">Imágenes</a>
+      <a class="nav-item" href="chat.html">Chat</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="user-mini">
+        <img src="assets/avatar.jpg" alt="avatar" class="avatar">
+        <div class="user-name" id="sidebar-username">Usuario</div>
+      </div>
+      <button id="logoutBtn" class="btn btn-ghost small">Cerrar sesión</button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <h2 class="intro-title">Resumen de Temporadas</h2>
+
+    <div class="intro-scroll">
+      <!-- Tarjetas flip para cada temporada -->
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front" style="background-image:url('assets/temporada1.jpg')">
+            <span class="season-label">Temporada 1</span>
+          </div>
+          <div class="flip-back">
+            <h3>Temporada 1</h3>
+            <p>La primera temporada de Aggretsuko sigue a Retsuko, una joven panda roja que trabaja en contabilidad en Tokio. Aparentemente dulce y tranquila, Retsuko sufre estrés diario por su jefe autoritario y compañeros exigentes. Para desahogarse, canta death metal en un karaoke todas las noches.
+
+Durante la temporada, enfrenta retos en el trabajo, conflictos con colegas y amoríos fallidos, mientras intenta encontrar su independencia y confianza personal. Con humor y crítica al ambiente laboral, la serie muestra cómo Retsuko aprende a defenderse y expresarse, equilibrando la presión profesional con sus deseos personales.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front" style="background-image:url('assets/temporada2.jpg')">
+            <span class="season-label">Temporada 2</span>
+          </div>
+          <div class="flip-back">
+            <h3>Temporada 2</h3>
+            <p>La segunda temporada de Aggretsuko continúa siguiendo a Retsuko, quien ahora intenta avanzar en su carrera y en su vida personal. En esta temporada, Retsuko enfrenta mayores desafíos laborales, incluyendo más conflictos con sus jefes y la presión de destacar en un ambiente competitivo.
+
+También se centra en su vida amorosa, con nuevas relaciones y decepciones, y en cómo lidia con la frustración de la rutina diaria. Para sobrellevar el estrés, sigue desahogándose en karaokes de death metal, su vía de escape emocional.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front" style="background-image:url('assets/temporada3.jpg')">
+            <span class="season-label">Temporada 3</span>
+          </div>
+          <div class="flip-back">
+            <h3>Temporada 3</h3>
+            <p>La tercera temporada de Aggretsuko muestra a Retsuko enfrentando cambios importantes en su vida laboral y personal. Tras asumir más responsabilidades en la oficina, debe lidiar con mayores presiones y expectativas de sus jefes, mientras intenta afirmarse y ser tomada en serio.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front" style="background-image:url('assets/temporada4.jpg')">
+            <span class="season-label">Temporada 4</span>
+          </div>
+          <div class="flip-back">
+            <h3>Temporada 4</h3>
+            <p>La cuarta temporada de Aggretsuko sigue a Retsuko mientras enfrenta un punto de inflexión en su vida profesional y personal. Después de años lidiando con el estrés laboral y las frustraciones cotidianas, comienza a explorar nuevas oportunidades y asumir riesgos para su desarrollo profesional.
+
+En lo personal, la temporada profundiza en sus relaciones amorosas y amistades, mostrando cómo aprende a establecer límites y priorizar su bienestar emocional. Por supuesto, sigue utilizando el karaoke de death metal como su forma de liberar la tensión acumulada.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-front" style="background-image:url('assets/temporada5.jpg')">
+            <span class="season-label">Temporada 5</span>
+          </div>
+          <div class="flip-back">
+            <h3>Temporada 5</h3>
+            <p>La quinta temporada de Aggretsuko continúa explorando la vida de Retsuko mientras se enfrenta a nuevos desafíos en su carrera y relaciones personales. En esta temporada, Retsuko se centra en encontrar un equilibrio más sólido entre su vida profesional y emocional, mientras lidia con las expectativas de sus jefes y los cambios en su entorno laboral.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flechas navegación -->
+    <button class="intro-arrow left" onclick="scrollIntro(-1)">&#10094;</button>
+    <button class="intro-arrow right" onclick="scrollIntro(1)">&#10095;</button>
+  </main>
+</div>
+<script src="js/app.js"></script>
+<script>
+function scrollIntro(dir){
+  document.querySelector('.intro-scroll')
+    .scrollBy({left: dir*350, behavior:'smooth'});
+}
+</script>
+</body>
+</html>
